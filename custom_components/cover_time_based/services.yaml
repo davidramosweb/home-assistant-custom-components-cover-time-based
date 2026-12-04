@@ -1,6 +1,14 @@
-  
-send_command:
-  description: Send device command through Cover.
+set_known_position:
+  target:
+    entity:
+      integration: cover_time_based
+      domain: cover
   fields:
-    command: {description: The command to be sent., example: 'open_cover'}
-    device_id: {description: device ID.}
+    position:
+      required: true
+      example: 50
+      selector:
+        number:
+          min: 0
+          max: 100
+          unit_of_measurement: "%"
