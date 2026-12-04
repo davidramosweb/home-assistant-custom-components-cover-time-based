@@ -1,6 +1,9 @@
 {
   "domain": "cover_time_based",
   "name": "Cover Time Based",
+  "categories": [
+    "blinds_curtains"
+  ],
   "codeowners": [
     "@davidramosweb"
   ],
