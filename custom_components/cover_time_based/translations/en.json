@@ -1,0 +1,19 @@
+{
+  "exceptions": {
+    "position_unknown": {
+      "message": "The position of {entity_id} is unknown. Open or close it fully first."
+    }
+  },
+  "services": {
+    "set_known_position": {
+      "name": "Set known position",
+      "description": "Tells the cover where it really is, without moving it. Use it when the estimate no longer matches, for example after moving the cover by other means.",
+      "fields": {
+        "position": {
+          "name": "Position",
+          "description": "Real position, from 0 (closed) to 100 (open)."
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "exceptions": {
+    "position_unknown": {
+      "message": "No se sabe la posición de {entity_id}. Ábrela o ciérrala del todo primero."
+    }
+  },
+  "services": {
+    "set_known_position": {
+      "name": "Fijar posición real",
+      "description": "Indica dónde está de verdad la persiana, sin moverla. Úsalo cuando la estimación ya no coincida, por ejemplo después de moverla por otro medio.",
+      "fields": {
+        "position": {
+          "name": "Posición",
+          "description": "Posición real, de 0 (cerrada) a 100 (abierta)."
+        }
+      }
+    }
+  }
+}

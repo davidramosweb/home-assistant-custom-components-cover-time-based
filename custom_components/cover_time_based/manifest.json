@@ -1,10 +1,10 @@
 {
   "domain": "cover_time_based",
   "name": "Cover Time Based",
-  "version": "1.0.0",
+  "codeowners": ["@davidramosweb"],
   "documentation": "https://github.com/davidramosweb/home-assistant-custom-components-cover-time-based",
-  "requirements": [
-    "xknx==0.9.4"
-  ],
-  "codeowners": ["@davidramosweb"]
+  "iot_class": "assumed_state",
+  "issue_tracker": "https://github.com/davidramosweb/home-assistant-custom-components-cover-time-based/issues",
+  "requirements": [],
+  "version": "2.0.0"
 }
