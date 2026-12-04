@@ -12,8 +12,9 @@ Home Assistant 2024.11 or newer. Version 2.0.0 was tested with 2026.10 and 2026.
 
 ## Installation
 
+- **Marketplace** (Home Assistant 2026.11 or newer): go to **Settings** > **Marketplace**, select **Add from link** and enter `davidramosweb/home-assistant-custom-components-cover-time-based`. Install **Cover Time Based** and restart Home Assistant.
+- **HACS** (older releases): add this repository as a custom repository of type *Integration*, install **Cover Time Based** and restart Home Assistant.
 - **Manually**: copy `custom_components/cover_time_based` into `<config>/custom_components/` and restart Home Assistant.
-- **HACS**: add this repository as a custom repository of type *Integration*, install **Cover Time Based** and restart Home Assistant.
 
 ## Configuration
 
@@ -87,3 +88,7 @@ python3.14 -m venv .venv
 .venv/bin/pip install -r requirements_test.txt
 .venv/bin/pytest
 ```
+
+## License
+
+MIT

@@ -1,10 +1,15 @@
 {
   "domain": "cover_time_based",
   "name": "Cover Time Based",
-  "codeowners": ["@davidramosweb"],
+  "categories": [
+    "blinds_curtains"
+  ],
+  "codeowners": [
+    "@davidramosweb"
+  ],
   "documentation": "https://github.com/davidramosweb/home-assistant-custom-components-cover-time-based",
   "iot_class": "assumed_state",
   "issue_tracker": "https://github.com/davidramosweb/home-assistant-custom-components-cover-time-based/issues",
   "requirements": [],
-  "version": "2.0.0"
+  "version": "2.0.1"
 }
