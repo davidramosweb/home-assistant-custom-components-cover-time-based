@@ -1,1 +1,7 @@
 pytest-homeassistant-custom-component==0.13.375
+# home-assistant-bluetooth only requires habluetooth>=4.0, so pip takes the
+# latest release, and habluetooth 10 removed util.recover_adapter, which the
+# plugin's Bluetooth fixture patches. Keep it at the version Home Assistant
+# pins in homeassistant/components/bluetooth/manifest.json for the release
+# above (2026.10.4), and update both together.
+habluetooth==7.1.2
